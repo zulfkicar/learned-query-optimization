@@ -1,0 +1,6 @@
+* text=auto eol=lf
+# Keep bytes covered by the evidence checksums intact.
+evidence.json -text whitespace=cr-at-eol
+*.gz binary
+records/*.json -text whitespace=cr-at-eol
+*.svg -text whitespace=cr-at-eol

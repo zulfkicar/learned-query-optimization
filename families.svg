@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="604" viewBox="0 0 1040 604" role="img" aria-labelledby="t d">
+<title id="t">How the gated model changed plan cost</title><desc id="d">Gated minus frequency mean log regret. Only the two-hub family favors gating.</desc>
+<rect width="1040" height="604" fill="#ffffff"/>
+<text x="36" y="42" fill="#182d43" font-family="Helvetica, Arial, sans-serif" font-size="25" text-anchor="start" font-weight="700">How the gated model changed plan cost</text>
+<text x="36" y="76" fill="#43576b" font-family="Helvetica, Arial, sans-serif" font-size="18" text-anchor="start" font-weight="400">Each shape has 144 paired queries. Positive values mean the gated plans cost more.</text>
+<text x="36" y="117" fill="#43576b" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="start" font-weight="700">Held-out shape</text>
+<text x="386" y="117" fill="#182d43" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="700">0</text>
+<text x="519.0" y="117" fill="#43576b" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="400">+0.005</text>
+<line x1="519.0" y1="131" x2="519.0" y2="519" stroke="#d5dfe5" stroke-width="1"/>
+<text x="652.0" y="117" fill="#43576b" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="400">+0.010</text>
+<line x1="652.0" y1="131" x2="652.0" y2="519" stroke="#d5dfe5" stroke-width="1"/>
+<text x="785.0" y="117" fill="#43576b" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="400">+0.015</text>
+<line x1="785.0" y1="131" x2="785.0" y2="519" stroke="#d5dfe5" stroke-width="1"/>
+<text x="918.0" y="117" fill="#43576b" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="400">+0.020</text>
+<line x1="918.0" y1="131" x2="918.0" y2="519" stroke="#d5dfe5" stroke-width="1"/>
+<line x1="386" y1="130" x2="386" y2="519" stroke="#182d43" stroke-width="2"/>
+<text x="36" y="158" fill="#43576b" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="start" font-weight="400">0</text>
+<text x="68" y="158" fill="#182d43" font-family="Helvetica, Arial, sans-serif" font-size="18" text-anchor="start" font-weight="400">5-vertex star</text>
+<line x1="386" y1="152" x2="827.525069911535" y2="152" stroke="#a6381d" stroke-width="3"/>
+<circle cx="827.525069911535" cy="152" r="5.5" fill="#a6381d"/>
+<text x="1002" y="158" fill="#a6381d" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="end" font-weight="700">+0.016599</text>
+<text x="36" y="201" fill="#43576b" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="start" font-weight="400">1</text>
+<text x="68" y="201" fill="#182d43" font-family="Helvetica, Arial, sans-serif" font-size="18" text-anchor="start" font-weight="400">Fork (2, 1, 1)</text>
+<line x1="386" y1="195" x2="858.1771733913538" y2="195" stroke="#a6381d" stroke-width="3"/>
+<circle cx="858.1771733913538" cy="195" r="5.5" fill="#a6381d"/>
+<text x="1002" y="201" fill="#a6381d" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="end" font-weight="700">+0.017751</text>
+<text x="36" y="244" fill="#43576b" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="start" font-weight="400">2</text>
+<text x="68" y="244" fill="#182d43" font-family="Helvetica, Arial, sans-serif" font-size="18" text-anchor="start" font-weight="400">5-vertex path</text>
+<line x1="386" y1="238" x2="500.2716871321366" y2="238" stroke="#a6381d" stroke-width="3"/>
+<circle cx="500.2716871321366" cy="238" r="5.5" fill="#a6381d"/>
+<text x="1002" y="244" fill="#a6381d" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="end" font-weight="700">+0.004296</text>
+<text x="36" y="287" fill="#43576b" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="start" font-weight="400">3</text>
+<text x="68" y="287" fill="#182d43" font-family="Helvetica, Arial, sans-serif" font-size="18" text-anchor="start" font-weight="400">6-vertex star</text>
+<line x1="386" y1="281" x2="486.6101103732317" y2="281" stroke="#a6381d" stroke-width="3"/>
+<circle cx="486.6101103732317" cy="281" r="5.5" fill="#a6381d"/>
+<text x="1002" y="287" fill="#a6381d" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="end" font-weight="700">+0.003782</text>
+<text x="36" y="330" fill="#43576b" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="start" font-weight="400">4</text>
+<text x="68" y="330" fill="#182d43" font-family="Helvetica, Arial, sans-serif" font-size="18" text-anchor="start" font-weight="400">Fork (2, 1, 1, 1)</text>
+<line x1="386" y1="324" x2="837.1715587448589" y2="324" stroke="#a6381d" stroke-width="3"/>
+<circle cx="837.1715587448589" cy="324" r="5.5" fill="#a6381d"/>
+<text x="1002" y="330" fill="#a6381d" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="end" font-weight="700">+0.016961</text>
+<text x="36" y="373" fill="#43576b" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="start" font-weight="400">5</text>
+<text x="68" y="373" fill="#182d43" font-family="Helvetica, Arial, sans-serif" font-size="18" text-anchor="start" font-weight="400">Two adjacent hubs</text>
+<line x1="386" y1="367" x2="384.7737257133908" y2="367" stroke="#006d70" stroke-width="3"/>
+<path d="M384.7737257133908 360 l7 7 -7 7 -7 -7 Z" fill="#006d70"/>
+<text x="1002" y="373" fill="#006d70" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="end" font-weight="700">-0.000046</text>
+<text x="36" y="416" fill="#43576b" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="start" font-weight="400">6</text>
+<text x="68" y="416" fill="#182d43" font-family="Helvetica, Arial, sans-serif" font-size="18" text-anchor="start" font-weight="400">Fork (3, 1, 1)</text>
+<line x1="386" y1="410" x2="434.16269955962446" y2="410" stroke="#a6381d" stroke-width="3"/>
+<circle cx="434.16269955962446" cy="410" r="5.5" fill="#a6381d"/>
+<text x="1002" y="416" fill="#a6381d" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="end" font-weight="700">+0.001811</text>
+<text x="36" y="459" fill="#43576b" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="start" font-weight="400">7</text>
+<text x="68" y="459" fill="#182d43" font-family="Helvetica, Arial, sans-serif" font-size="18" text-anchor="start" font-weight="400">Fork (2, 2, 1)</text>
+<line x1="386" y1="453" x2="418.56768798488133" y2="453" stroke="#a6381d" stroke-width="3"/>
+<circle cx="418.56768798488133" cy="453" r="5.5" fill="#a6381d"/>
+<text x="1002" y="459" fill="#a6381d" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="end" font-weight="700">+0.001224</text>
+<text x="36" y="502" fill="#43576b" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="start" font-weight="400">8</text>
+<text x="68" y="502" fill="#182d43" font-family="Helvetica, Arial, sans-serif" font-size="18" text-anchor="start" font-weight="400">6-vertex path</text>
+<line x1="386" y1="496" x2="795.9795089391596" y2="496" stroke="#a6381d" stroke-width="3"/>
+<circle cx="795.9795089391596" cy="496" r="5.5" fill="#a6381d"/>
+<text x="1002" y="502" fill="#a6381d" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="end" font-weight="700">+0.015413</text>
+<line x1="36" y1="534" x2="1004" y2="534" stroke="#c4d0da" stroke-width="1"/>
+<text x="36" y="574" fill="#182d43" font-family="Helvetica, Arial, sans-serif" font-size="19" text-anchor="start" font-weight="700">Mean across nine shapes</text>
+<text x="1002" y="574" fill="#182d43" font-family="Helvetica, Arial, sans-serif" font-size="20" text-anchor="end" font-weight="700">+0.008643</text>
+<text x="619" y="574" fill="#43576b" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="400">Difference in mean log regret</text>
+</svg>
