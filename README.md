@@ -1,23 +1,23 @@
-# Learned Query Optimization: Choosing a Join Order on Unseen Graphs
+# The Effect of Learned Row-Count Estimates on Database Join Order
 
 A database can join the same tables in several orders and return exactly the same answer. One order might produce a small intermediate table. Another might create thousands of rows that the next join discards. The optimizer has to choose before it knows those row counts.
 
-I tested whether a learned correction to row-count estimates leads to cheaper join plans on unfamiliar query shapes. On **1,296 synthetic queries**, a simple estimate based on key frequencies gave better plans on average. The learned correction with a gate won 151 comparisons, tied 823 and lost 322.
+I compared a simple estimate based on how often keys occur with two ways of using a model trained on earlier queries. I kept the algorithm that chooses the join order the same throughout. This let me measure what changed just because the row estimates changed.
+
+Across **1,296 synthetic queries**, the frequency estimate led to cheaper plans on average. The most interesting case involved five tables, two possible next steps and exactly the same final answer.
 
 [Try a query](#try-a-query) · [Read the methods](METHODS.md) · [See the 1,296 comparisons](cases.csv)
 
 ## How one estimate changes the plan
 
-In this five-table example, the allowed joins are A–E, B–E, C–D and D–E. Both plans first form AE (180 rows) and CD (32 rows). The next step depends on which intermediate result the optimizer expects to be smaller.
+Here, the allowed joins are A–E, B–E, C–D and D–E. Both plans first form AE (180 rows) and CD (32 rows). The next step depends on which intermediate result the optimizer expects to be smaller.
 
 | Next step | Frequency estimate | Gated estimate | Actual rows |
 |---|---:|---:|---:|
 | Join AE with CD | 639 | 20,298 | 131 |
 | Join AE with B | 1,445 | 2,729 | 6,409 |
 
-The two plans have the same first two joins and final result. The cheaper
-next join therefore decides which of these two plans costs less. Frequency
-favored the first row. The gated model favored the second.
+The frequency estimate favoured joining AE with CD: 639 predicted rows against 1,445. The learned estimate reversed that ordering, predicting just 2,729 rows for AE with B against 20,298 for AE with CD. Since the first two joins and the final result are identical, that one choice accounts for the entire cost difference.
 
 ![The plans diverge after CD and AE. The next join produces 131 or 6,409 rows.](joins.svg)
 
@@ -28,7 +28,7 @@ can go wrong. It comes from family 1, draw 12, with a shared column and
 misaligned popular keys. The always-on model chose the same plan as the
 gated model here, so this example alone cannot isolate the effect of gating.
 
-## Experiment
+## Predicting the number of rows
 
 I used all nine tree shapes with five or six tables. In each round, models trained on eight shapes and predicted row counts for the ninth. Each shape had 24 sets of table sizes, two ways of sharing join columns and three distributions of join keys. The same exact planner chose an order for every estimator.
 
@@ -38,7 +38,9 @@ I used all nine tree shapes with five or six tables. In each round, models train
 
 I counted the rows produced at each join, including the final join. **Log regret** is the natural logarithm of (1 + chosen cost) / (1 + cheapest cost). Zero means the chosen plan was optimal. To account for ties, I averaged each query's regret across 20 shared renumberings of the tables. A win means lower average regret on that query.
 
-## Results
+## Results on unseen query shapes
+
+The gated model chose a cheaper plan than the frequency estimate on 151 queries, tied on 823 and lost on 322. The table compares log regret, so smaller values indicate better plans.
 
 | Estimator | Mean | 95th percentile |
 |---|---:|---:|
