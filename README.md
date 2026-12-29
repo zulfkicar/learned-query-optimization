@@ -2,11 +2,28 @@
 
 A database can join the same tables in several orders and return exactly the same answer. One order might produce a small intermediate table. Another might create thousands of rows that the next join discards. The optimizer has to choose before it knows those row counts.
 
+For example, a retailer wants every invoice line containing `MUG` in the product description. With the [same SQL query](retail/purchases.sql), it makes sense to start with customers in France but with products in the UK. The difference comes from how many rows survive each filter.
+
 I compared a simple estimate based on how often keys occur with two ways of using a model trained on earlier queries. I kept the algorithm that chooses the join order the same throughout. This let me measure what changed just because the row estimates changed.
 
 Across **1,296 synthetic queries**, the frequency estimate led to cheaper plans on average. The most interesting case involved five tables, two possible next steps and exactly the same final answer.
 
-[Try a query](#try-a-query) · [Read the methods](METHODS.md) · [See the 1,296 comparisons](cases.csv)
+[Run the SQLite example](#a-purchase-query-in-sqlite) · [Try a query](#try-a-query) · [Read the methods](METHODS.md) · [See the 1,296 comparisons](cases.csv)
+
+## A purchase query in SQLite
+
+Run `python -m retail` from the repository root with Python 3.11 or later. It builds a temporary SQLite database from a week of [UCI Online Retail](https://doi.org/10.24432/C5BW33) transactions and checks five ways of joining customers, invoices, invoice lines and products. No downloads or additional packages are required.
+
+| Customer country | Customers first | Products first | Matching invoice lines |
+|---|---:|---:|---:|
+| France | **8 + 170 + 8 = 186** | 193 + 193 + 8 = 394 | 8 |
+| United Kingdom | 454 + 8,814 + 179 = 9,447 | **193 + 193 + 179 = 565** | 179 |
+
+For France, eight invoices lead to 170 lines. Just eight of those lines match the search. For the UK, starting with customers means carrying 8,814 lines into the last join. Starting with products narrows the search to 193 lines across all countries.
+
+The totals count rows produced by three joins, including the final answer. They don't measure elapsed time. The [walkthrough](retail/README.md) includes all five orders, SQLite’s own plan and a search for `CANDLE` where the planner makes the wrong choice.
+
+This example uses the same planner with a simple estimate based on table sizes. The learned estimators below were tested separately on synthetic queries.
 
 ## How one estimate changes the plan
 
