@@ -91,3 +91,90 @@ To verify the four CSVs, [download the original ZIP](https://archive.ics.uci.edu
 python -m retail.build /path/to/online+retail.zip
 python -m unittest test_retail
 ```
+
+## Reproduce the learned comparison
+
+This is a separate experiment with the same four tables and the same five
+orders. Use the **original UCI ZIP** linked above, with `Online Retail.xlsx`
+inside. From the repository root, in a Python 3.13 environment:
+
+```sh
+python -m pip install -r requirements.txt
+python -m retail.study /path/to/online+retail.zip --check
+python -m unittest test_retail_study
+```
+
+[Study script](study.py) · [Protocol fixed before fitting](PROTOCOL.md) ·
+[Results](results.md) · [Aggregate counts, intervals and worst cases](results.json)
+
+The script checks the archive hash, rebuilds the December tables and compares
+them with the bundled extract. It reads the workbook once and uses in-memory
+SQLite databases. It needs no network access and writes no records. Without
+a flag it prints the Markdown tables. `--json` prints the aggregates instead.
+`--check` also repeats the literal SQL counts and compares the output with
+both saved files. The unit tests need no workbook. I used Python 3.13.7,
+SQLite 3.50.4 and the versions in [requirements.txt](../requirements.txt).
+
+### Which terms were new?
+
+I used 6–12 December 2010 for development. I took words of at least four
+ASCII letters, then applied the actual substring predicate. Different words
+can find exactly the same listings. Collapsing those filters left 1,134
+examples from 1,222 words. Each contributed one training label: its number
+of lines in the join between lines and products.
+
+I kept January words only if they occurred nowhere in the development
+descriptions, contained no development word and did not select exactly the
+same listings as a development word on that week's catalogue. I collapsed
+duplicate listing sets again. The search terms are new, but the same
+retailer, countries and some products can recur. This is a narrow test:
+122 of 154 term-week filters matched just one listing.
+
+| Week starting | Lines | Terms | Countries | Searches |
+|---|---:|---:|---:|---:|
+| 10 January 2011 | 4,681 | 48 | 10 | 480 |
+| 17 January 2011 | 4,660 | 51 | 13 | 663 |
+| 24 January 2011 | 5,594 | 55 | 17 | 935 |
+
+### What did the model know?
+
+The [estimators](estimates.py) can read the filtered customers and listings,
+table sizes and summaries of individual columns in the current week. They
+cannot look up an arbitrary listing's line count. For each frequency summary
+I kept the 32 most common keys and two averages for the rest. The model
+uses those statistics and properties such as description length to correct
+the estimated number of lines for the product filter. It does not predict
+the final answer. I fit it once on December and used it unchanged in January.
+
+The [measurement code](measurement.py) reads the January joins after the
+script has hashed every plan choice. It counts the rows in each connected
+join and sums the two intermediate outputs plus the final answer for each
+tree. Tied minima count as optimal. For 82 searches, all five materialized
+trees matched the direct query row for row. With `--check`, the program also
+counts the original SELECT for all 2,078 searches and checks the component
+joins using literal predicates instead of grouped counts.
+
+The [summary code](reporting.py) compares each choice with the cheapest of
+five. Extra rows are the difference in costs. Log regret is the natural log
+of their ratio after adding one to each. The JSON also reports the mean of
+log(1 + extra rows), which is a different quantity. I resampled the 88
+distinct terms, keeping a term's countries and weeks together. This measures
+how much the comparison depends on which words appear in this sample.
+
+### Replaying the watch list
+
+The [February replay](REPEATS.md) keeps the December fit and repeats two
+lists of January searches. Run these from the repository root:
+
+~~~sh
+python -m retail.repeats /path/to/online+retail.zip --check
+python -m retail.impact /path/to/online+retail.zip
+~~~
+
+The second command runs all five join orders for each of the [20 searches
+whose cost changed](impact.csv). It checks those counts against the
+[figure](impact.svg) and saved table. For a quick check of the table
+and figure without the workbook use `python -m retail.impact`.
+The optional `--write` flag regenerates both files from the workbook.
+In the table, **saved** means frequency rows minus learned rows. Each week
+is named by its Monday.

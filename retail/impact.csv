@@ -1,0 +1,21 @@
+list,week,country,term,matches,frequency,learned,saved
+watch,2011-02-07,Australia,SONG,0,9,12,-3
+watch,2011-02-07,France,GUARD,0,9,12,-3
+watch,2011-02-07,France,PASTEL,0,4,2,2
+watch,2011-02-07,France,SUEDE,0,4,2,2
+watch,2011-02-14,EIRE,FLASK,0,7,4,3
+watch,2011-02-14,Germany,CELEBRATION,0,8,6,2
+watch,2011-02-28,EIRE,FRESH,0,5,4,1
+watch,2011-02-28,EIRE,SONG,1,17,27,-10
+watch,2011-02-28,Germany,SONG,0,16,26,-10
+watch,2011-02-28,Germany,URBAN,0,5,4,1
+volume,2011-02-07,France,LUNCH,0,54,112,-58
+volume,2011-02-07,Netherlands,APRON,1,15,21,-6
+volume,2011-02-14,France,LUNCH,5,177,135,42
+volume,2011-02-21,Belgium,WOODLAND,3,28,58,-30
+volume,2011-02-21,Portugal,DOILIES,1,44,32,12
+volume,2011-02-28,Channel Islands,BALLOON,0,40,16,24
+volume,2011-02-28,Finland,HEARTS,0,195,54,141
+volume,2011-02-28,Greece,BOTANICAL,0,23,10,13
+volume,2011-02-28,Greece,CABIN,0,23,26,-3
+volume,2011-02-28,Portugal,CONTAINER,0,14,23,-9

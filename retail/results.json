@@ -1,0 +1,1151 @@
+{
+  "archive_sha256": "f5385cbb54bbebf7196389109c6b0621faab0c304e3702548165e71c84aede8b",
+  "protocol_sha256": "da6e4f3be7831fd0764798974753799c6035c9ec7abac2c4fd312b6f7925c279",
+  "choices_sha256": "0d5ac0110413067be2f6cd3cb25ace666b0ab60b27d64a618a5791cd9f65b71b",
+  "weeks": {
+    "2010-12-06": {
+      "customers": 406,
+      "invoices": 487,
+      "products": 1788,
+      "lines": 9536,
+      "countries": 13,
+      "words": 1222,
+      "development_overlap": 0,
+      "development_aliases": 0,
+      "duplicate_filters": 88,
+      "terms": 1134,
+      "single_listing_terms": 399
+    },
+    "2011-01-10": {
+      "customers": 212,
+      "invoices": 233,
+      "products": 1446,
+      "lines": 4681,
+      "countries": 10,
+      "words": 1029,
+      "development_overlap": 976,
+      "development_aliases": 1,
+      "duplicate_filters": 4,
+      "terms": 48,
+      "single_listing_terms": 38
+    },
+    "2011-01-17": {
+      "customers": 185,
+      "invoices": 204,
+      "products": 1433,
+      "lines": 4660,
+      "countries": 13,
+      "words": 1036,
+      "development_overlap": 972,
+      "development_aliases": 9,
+      "duplicate_filters": 4,
+      "terms": 51,
+      "single_listing_terms": 43
+    },
+    "2011-01-24": {
+      "customers": 243,
+      "invoices": 265,
+      "products": 1456,
+      "lines": 5594,
+      "countries": 17,
+      "words": 1039,
+      "development_overlap": 978,
+      "development_aliases": 2,
+      "duplicate_filters": 4,
+      "terms": 55,
+      "single_listing_terms": 41
+    }
+  },
+  "sqlite_checks": {
+    "queries": 82,
+    "materialized_trees": 410,
+    "empty": 75,
+    "nonempty": 7
+  },
+  "bootstrap": {
+    "draws": 2000,
+    "seed": 43,
+    "unit": "term"
+  },
+  "all": {
+    "queries": 2078,
+    "terms": 88,
+    "minimum_rows": 9615,
+    "minimum_ties": 612,
+    "methods": {
+      "uniform": {
+        "optimal": 1712,
+        "optimal_fraction": 0.823869105,
+        "total_extra": 838,
+        "mean_extra": 0.403272377,
+        "median_extra": 0.0,
+        "p95_extra": 2.0,
+        "max_extra": 51,
+        "mean_log1p_extra": 0.17948455,
+        "mean_log_regret": 0.066652303,
+        "median_log_regret": 0.0,
+        "p95_log_regret": 0.510825624,
+        "max_log_regret": 1.272965676
+      },
+      "frequency": {
+        "optimal": 1746,
+        "optimal_fraction": 0.840230991,
+        "total_extra": 744,
+        "mean_extra": 0.358036574,
+        "median_extra": 0.0,
+        "p95_extra": 2.0,
+        "max_extra": 51,
+        "mean_log1p_extra": 0.156921356,
+        "mean_log_regret": 0.056062139,
+        "median_log_regret": 0.0,
+        "p95_log_regret": 0.510825624,
+        "max_log_regret": 1.098612289
+      },
+      "log_tail": {
+        "optimal": 1869,
+        "optimal_fraction": 0.899422522,
+        "total_extra": 545,
+        "mean_extra": 0.262271415,
+        "median_extra": 0.0,
+        "p95_extra": 1.0,
+        "max_extra": 51,
+        "mean_log1p_extra": 0.099598029,
+        "mean_log_regret": 0.030460897,
+        "median_log_regret": 0.0,
+        "p95_log_regret": 0.287682072,
+        "max_log_regret": 1.098612289
+      },
+      "learned": {
+        "optimal": 1901,
+        "optimal_fraction": 0.914821944,
+        "total_extra": 509,
+        "mean_extra": 0.244947064,
+        "median_extra": 0.0,
+        "p95_extra": 1.0,
+        "max_extra": 51,
+        "mean_log1p_extra": 0.086337603,
+        "mean_log_regret": 0.023884043,
+        "median_log_regret": 0.0,
+        "p95_log_regret": 0.287682072,
+        "max_log_regret": 1.098612289
+      }
+    },
+    "learned_minus": {
+      "uniform": {
+        "wins": 226,
+        "ties": 1815,
+        "losses": 37,
+        "optimal_fraction": {
+          "difference": 0.090952839,
+          "interval": [
+            0.070249423,
+            0.10942857
+          ]
+        },
+        "extra": {
+          "difference": -0.158325313,
+          "interval": [
+            -0.207053305,
+            -0.101643656
+          ]
+        },
+        "log_regret": {
+          "difference": -0.04276826,
+          "interval": [
+            -0.050795996,
+            -0.034610162
+          ]
+        }
+      },
+      "frequency": {
+        "wins": 178,
+        "ties": 1877,
+        "losses": 23,
+        "optimal_fraction": {
+          "difference": 0.074590953,
+          "interval": [
+            0.056411803,
+            0.091453083
+          ]
+        },
+        "extra": {
+          "difference": -0.113089509,
+          "interval": [
+            -0.152536947,
+            -0.068458143
+          ]
+        },
+        "log_regret": {
+          "difference": -0.032178096,
+          "interval": [
+            -0.038954474,
+            -0.025074799
+          ]
+        }
+      },
+      "log_tail": {
+        "wins": 43,
+        "ties": 2024,
+        "losses": 11,
+        "optimal_fraction": {
+          "difference": 0.015399423,
+          "interval": [
+            0.007753677,
+            0.022833178
+          ]
+        },
+        "extra": {
+          "difference": -0.01732435,
+          "interval": [
+            -0.032604904,
+            0.002004109
+          ]
+        },
+        "log_regret": {
+          "difference": -0.006576854,
+          "interval": [
+            -0.008997932,
+            -0.004087961
+          ]
+        }
+      }
+    }
+  },
+  "subsets": {
+    "empty": {
+      "queries": 1891,
+      "terms": 88,
+      "minimum_rows": 7888,
+      "minimum_ties": 606,
+      "methods": {
+        "uniform": {
+          "optimal": 1535,
+          "optimal_fraction": 0.81173982,
+          "total_extra": 814,
+          "mean_extra": 0.430460074,
+          "median_extra": 0.0,
+          "p95_extra": 2.0,
+          "max_extra": 51,
+          "mean_log1p_extra": 0.191430563,
+          "mean_log_regret": 0.072031829,
+          "median_log_regret": 0.0,
+          "p95_log_regret": 0.510825624,
+          "max_log_regret": 1.272965676
+        },
+        "frequency": {
+          "optimal": 1569,
+          "optimal_fraction": 0.829719725,
+          "total_extra": 706,
+          "mean_extra": 0.373347435,
+          "median_extra": 0.0,
+          "p95_extra": 2.0,
+          "max_extra": 51,
+          "mean_log1p_extra": 0.16613993,
+          "mean_log_regret": 0.060264648,
+          "median_log_regret": 0.0,
+          "p95_log_regret": 0.510825624,
+          "max_log_regret": 1.098612289
+        },
+        "log_tail": {
+          "optimal": 1691,
+          "optimal_fraction": 0.894235854,
+          "total_extra": 509,
+          "mean_extra": 0.269169751,
+          "median_extra": 0.0,
+          "p95_extra": 1.0,
+          "max_extra": 51,
+          "mean_log1p_extra": 0.103728898,
+          "mean_log_regret": 0.032202326,
+          "median_log_regret": 0.0,
+          "p95_log_regret": 0.287682072,
+          "max_log_regret": 1.098612289
+        },
+        "learned": {
+          "optimal": 1719,
+          "optimal_fraction": 0.909042834,
+          "total_extra": 480,
+          "mean_extra": 0.25383395,
+          "median_extra": 0.0,
+          "p95_extra": 1.0,
+          "max_extra": 51,
+          "mean_log1p_extra": 0.091266614,
+          "mean_log_regret": 0.025535847,
+          "median_log_regret": 0.0,
+          "p95_log_regret": 0.287682072,
+          "max_log_regret": 1.098612289
+        }
+      },
+      "learned_minus": {
+        "frequency": {
+          "wins": 173,
+          "ties": 1695,
+          "losses": 23,
+          "optimal_fraction": {
+            "difference": 0.079323109,
+            "interval": [
+              0.059845482,
+              0.097879408
+            ]
+          },
+          "extra": {
+            "difference": -0.119513485,
+            "interval": [
+              -0.161638553,
+              -0.070848967
+            ]
+          },
+          "log_regret": {
+            "difference": -0.0347288,
+            "interval": [
+              -0.042040045,
+              -0.027069523
+            ]
+          }
+        }
+      }
+    },
+    "nonempty": {
+      "queries": 187,
+      "terms": 88,
+      "minimum_rows": 1727,
+      "minimum_ties": 6,
+      "methods": {
+        "uniform": {
+          "optimal": 177,
+          "optimal_fraction": 0.946524064,
+          "total_extra": 24,
+          "mean_extra": 0.128342246,
+          "median_extra": 0.0,
+          "p95_extra": 0.7,
+          "max_extra": 8,
+          "mean_log1p_extra": 0.05868289,
+          "mean_log_regret": 0.012252924,
+          "median_log_regret": 0.0,
+          "p95_log_regret": 0.066717126,
+          "max_log_regret": 0.405465108
+        },
+        "frequency": {
+          "optimal": 177,
+          "optimal_fraction": 0.946524064,
+          "total_extra": 38,
+          "mean_extra": 0.203208556,
+          "median_extra": 0.0,
+          "p95_extra": 0.7,
+          "max_extra": 22,
+          "mean_log1p_extra": 0.063700374,
+          "mean_log_regret": 0.013565115,
+          "median_log_regret": 0.0,
+          "p95_log_regret": 0.066717126,
+          "max_log_regret": 0.613104473
+        },
+        "log_tail": {
+          "optimal": 178,
+          "optimal_fraction": 0.951871658,
+          "total_extra": 36,
+          "mean_extra": 0.192513369,
+          "median_extra": 0.0,
+          "p95_extra": 0.0,
+          "max_extra": 22,
+          "mean_log1p_extra": 0.057825442,
+          "mean_log_regret": 0.012851043,
+          "median_log_regret": 0.0,
+          "p95_log_regret": 0.0,
+          "max_log_regret": 0.613104473
+        },
+        "learned": {
+          "optimal": 182,
+          "optimal_fraction": 0.973262032,
+          "total_extra": 29,
+          "mean_extra": 0.155080214,
+          "median_extra": 0.0,
+          "p95_extra": 0.0,
+          "max_extra": 22,
+          "mean_log1p_extra": 0.036493977,
+          "mean_log_regret": 0.007180503,
+          "median_log_regret": 0.0,
+          "p95_log_regret": 0.0,
+          "max_log_regret": 0.613104473
+        }
+      },
+      "learned_minus": {
+        "frequency": {
+          "wins": 5,
+          "ties": 182,
+          "losses": 0,
+          "optimal_fraction": {
+            "difference": 0.026737968,
+            "interval": [
+              0.005024497,
+              0.055913362
+            ]
+          },
+          "extra": {
+            "difference": -0.048128342,
+            "interval": [
+              -0.105529199,
+              -0.005127551
+            ]
+          },
+          "log_regret": {
+            "difference": -0.006384612,
+            "interval": [
+              -0.013790581,
+              -0.000790415
+            ]
+          }
+        }
+      }
+    },
+    "1 customer": {
+      "queries": 1312,
+      "terms": 88,
+      "minimum_rows": 5242,
+      "minimum_ties": 554,
+      "methods": {
+        "uniform": {
+          "optimal": 1190,
+          "optimal_fraction": 0.907012195,
+          "total_extra": 361,
+          "mean_extra": 0.275152439,
+          "median_extra": 0.0,
+          "p95_extra": 2.0,
+          "max_extra": 51,
+          "mean_log1p_extra": 0.100214156,
+          "mean_log_regret": 0.035567696,
+          "median_log_regret": 0.0,
+          "p95_log_regret": 0.287682072,
+          "max_log_regret": 1.272965676
+        },
+        "frequency": {
+          "optimal": 1186,
+          "optimal_fraction": 0.903963415,
+          "total_extra": 425,
+          "mean_extra": 0.323932927,
+          "median_extra": 0.0,
+          "p95_extra": 2.0,
+          "max_extra": 51,
+          "mean_log1p_extra": 0.108450161,
+          "mean_log_regret": 0.036330475,
+          "median_log_regret": 0.0,
+          "p95_log_regret": 0.287682072,
+          "max_log_regret": 1.098612289
+        },
+        "log_tail": {
+          "optimal": 1217,
+          "optimal_fraction": 0.927591463,
+          "total_extra": 373,
+          "mean_extra": 0.28429878,
+          "median_extra": 0.0,
+          "p95_extra": 1.0,
+          "max_extra": 51,
+          "mean_log1p_extra": 0.085582532,
+          "mean_log_regret": 0.026242517,
+          "median_log_regret": 0.0,
+          "p95_log_regret": 0.248864536,
+          "max_log_regret": 1.098612289
+        },
+        "learned": {
+          "optimal": 1245,
+          "optimal_fraction": 0.948932927,
+          "total_extra": 343,
+          "mean_extra": 0.261432927,
+          "median_extra": 0.0,
+          "p95_extra": 1.0,
+          "max_extra": 51,
+          "mean_log1p_extra": 0.067311461,
+          "mean_log_regret": 0.016855283,
+          "median_log_regret": 0.0,
+          "p95_log_regret": 0.068844774,
+          "max_log_regret": 1.098612289
+        }
+      },
+      "learned_minus": {
+        "frequency": {
+          "wins": 69,
+          "ties": 1233,
+          "losses": 10,
+          "optimal_fraction": {
+            "difference": 0.044969512,
+            "interval": [
+              0.032088694,
+              0.057429496
+            ]
+          },
+          "extra": {
+            "difference": -0.0625,
+            "interval": [
+              -0.092577164,
+              -0.028203915
+            ]
+          },
+          "log_regret": {
+            "difference": -0.019475193,
+            "interval": [
+              -0.024436603,
+              -0.014371579
+            ]
+          }
+        }
+      }
+    },
+    "2-9 customers": {
+      "queries": 509,
+      "terms": 88,
+      "minimum_rows": 2446,
+      "minimum_ties": 58,
+      "methods": {
+        "uniform": {
+          "optimal": 273,
+          "optimal_fraction": 0.536345776,
+          "total_extra": 430,
+          "mean_extra": 0.844793713,
+          "median_extra": 0.0,
+          "p95_extra": 3.0,
+          "max_extra": 12,
+          "mean_log1p_extra": 0.446475689,
+          "mean_log_regret": 0.174881291,
+          "median_log_regret": 0.0,
+          "p95_log_regret": 0.510825624,
+          "max_log_regret": 0.693147181
+        },
+        "frequency": {
+          "optimal": 306,
+          "optimal_fraction": 0.601178782,
+          "total_extra": 312,
+          "mean_extra": 0.612966601,
+          "median_extra": 0.0,
+          "p95_extra": 2.0,
+          "max_extra": 11,
+          "mean_log1p_extra": 0.354410154,
+          "mean_log_regret": 0.134707658,
+          "median_log_regret": 0.0,
+          "p95_log_regret": 0.510825624,
+          "max_log_regret": 0.538996501
+        },
+        "log_tail": {
+          "optimal": 398,
+          "optimal_fraction": 0.781925344,
+          "total_extra": 165,
+          "mean_extra": 0.324165029,
+          "median_extra": 0.0,
+          "p95_extra": 1.0,
+          "max_extra": 11,
+          "mean_log1p_extra": 0.1793305,
+          "mean_log_regret": 0.056192963,
+          "median_log_regret": 0.0,
+          "p95_log_regret": 0.287682072,
+          "max_log_regret": 0.446287103
+        },
+        "learned": {
+          "optimal": 401,
+          "optimal_fraction": 0.787819253,
+          "total_extra": 161,
+          "mean_extra": 0.316306483,
+          "median_extra": 0.0,
+          "p95_extra": 1.0,
+          "max_extra": 11,
+          "mean_log1p_extra": 0.174448561,
+          "mean_log_regret": 0.053726673,
+          "median_log_regret": 0.0,
+          "p95_log_regret": 0.287682072,
+          "max_log_regret": 0.446287103
+        }
+      },
+      "learned_minus": {
+        "frequency": {
+          "wins": 108,
+          "ties": 388,
+          "losses": 13,
+          "optimal_fraction": {
+            "difference": 0.186640472,
+            "interval": [
+              0.131964417,
+              0.233635903
+            ]
+          },
+          "extra": {
+            "difference": -0.296660118,
+            "interval": [
+              -0.401649381,
+              -0.16879077
+            ]
+          },
+          "log_regret": {
+            "difference": -0.080980984,
+            "interval": [
+              -0.100731447,
+              -0.060970172
+            ]
+          }
+        }
+      }
+    },
+    "10+ customers": {
+      "queries": 257,
+      "terms": 88,
+      "minimum_rows": 1927,
+      "minimum_ties": 0,
+      "methods": {
+        "uniform": {
+          "optimal": 249,
+          "optimal_fraction": 0.968871595,
+          "total_extra": 47,
+          "mean_extra": 0.182879377,
+          "median_extra": 0.0,
+          "p95_extra": 0.0,
+          "max_extra": 12,
+          "mean_log1p_extra": 0.055376642,
+          "mean_log_regret": 0.01098868,
+          "median_log_regret": 0.0,
+          "p95_log_regret": 0.0,
+          "max_log_regret": 0.762140052
+        },
+        "frequency": {
+          "optimal": 254,
+          "optimal_fraction": 0.988326848,
+          "total_extra": 7,
+          "mean_extra": 0.027237354,
+          "median_extra": 0.0,
+          "p95_extra": 0.0,
+          "max_extra": 4,
+          "mean_log1p_extra": 0.013234231,
+          "mean_log_regret": 0.001032467,
+          "median_log_regret": 0.0,
+          "p95_log_regret": 0.0,
+          "max_log_regret": 0.129211731
+        },
+        "log_tail": {
+          "optimal": 254,
+          "optimal_fraction": 0.988326848,
+          "total_extra": 7,
+          "mean_extra": 0.027237354,
+          "median_extra": 0.0,
+          "p95_extra": 0.0,
+          "max_extra": 4,
+          "mean_log1p_extra": 0.013234231,
+          "mean_log_regret": 0.001032467,
+          "median_log_regret": 0.0,
+          "p95_log_regret": 0.0,
+          "max_log_regret": 0.129211731
+        },
+        "learned": {
+          "optimal": 255,
+          "optimal_fraction": 0.992217899,
+          "total_extra": 5,
+          "mean_extra": 0.019455253,
+          "median_extra": 0.0,
+          "p95_extra": 0.0,
+          "max_extra": 4,
+          "mean_log1p_extra": 0.008959475,
+          "mean_log_regret": 0.00066161,
+          "median_log_regret": 0.0,
+          "p95_log_regret": 0.0,
+          "max_log_regret": 0.129211731
+        }
+      },
+      "learned_minus": {
+        "frequency": {
+          "wins": 1,
+          "ties": 256,
+          "losses": 0,
+          "optimal_fraction": {
+            "difference": 0.003891051,
+            "interval": [
+              0.0,
+              0.012195122
+            ]
+          },
+          "extra": {
+            "difference": -0.007782101,
+            "interval": [
+              -0.024390244,
+              0.0
+            ]
+          },
+          "log_regret": {
+            "difference": -0.000370857,
+            "interval": [
+              -0.001162319,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    "2011-01-10": {
+      "queries": 480,
+      "terms": 48,
+      "minimum_rows": 2424,
+      "minimum_ties": 127,
+      "methods": {
+        "uniform": {
+          "optimal": 399,
+          "optimal_fraction": 0.83125,
+          "total_extra": 254,
+          "mean_extra": 0.529166667,
+          "median_extra": 0.0,
+          "p95_extra": 2.0,
+          "max_extra": 51,
+          "mean_log1p_extra": 0.187917895,
+          "mean_log_regret": 0.06772363,
+          "median_log_regret": 0.0,
+          "p95_log_regret": 0.510825624,
+          "max_log_regret": 0.993251773
+        },
+        "frequency": {
+          "optimal": 400,
+          "optimal_fraction": 0.833333333,
+          "total_extra": 246,
+          "mean_extra": 0.5125,
+          "median_extra": 0.0,
+          "p95_extra": 2.0,
+          "max_extra": 51,
+          "mean_log1p_extra": 0.183340344,
+          "mean_log_regret": 0.067156889,
+          "median_log_regret": 0.0,
+          "p95_log_regret": 0.510825624,
+          "max_log_regret": 0.993251773
+        },
+        "log_tail": {
+          "optimal": 461,
+          "optimal_fraction": 0.960416667,
+          "total_extra": 151,
+          "mean_extra": 0.314583333,
+          "median_extra": 0.0,
+          "p95_extra": 0.0,
+          "max_extra": 51,
+          "mean_log1p_extra": 0.060187815,
+          "mean_log_regret": 0.011472353,
+          "median_log_regret": 0.0,
+          "p95_log_regret": 0.0,
+          "max_log_regret": 0.993251773
+        },
+        "learned": {
+          "optimal": 461,
+          "optimal_fraction": 0.960416667,
+          "total_extra": 151,
+          "mean_extra": 0.314583333,
+          "median_extra": 0.0,
+          "p95_extra": 0.0,
+          "max_extra": 51,
+          "mean_log1p_extra": 0.060187815,
+          "mean_log_regret": 0.011472353,
+          "median_log_regret": 0.0,
+          "p95_log_regret": 0.0,
+          "max_log_regret": 0.993251773
+        }
+      },
+      "learned_minus": {
+        "frequency": {
+          "wins": 67,
+          "ties": 407,
+          "losses": 6,
+          "optimal_fraction": {
+            "difference": 0.127083333,
+            "interval": [
+              0.091666667,
+              0.15625
+            ]
+          },
+          "extra": {
+            "difference": -0.197916667,
+            "interval": [
+              -0.2875,
+              -0.081197917
+            ]
+          },
+          "log_regret": {
+            "difference": -0.055684536,
+            "interval": [
+              -0.068933558,
+              -0.040367719
+            ]
+          }
+        }
+      }
+    },
+    "2011-01-17": {
+      "queries": 663,
+      "terms": 51,
+      "minimum_rows": 2934,
+      "minimum_ties": 172,
+      "methods": {
+        "uniform": {
+          "optimal": 497,
+          "optimal_fraction": 0.749622926,
+          "total_extra": 301,
+          "mean_extra": 0.453996983,
+          "median_extra": 0.0,
+          "p95_extra": 2.0,
+          "max_extra": 12,
+          "mean_log1p_extra": 0.228946098,
+          "mean_log_regret": 0.084680477,
+          "median_log_regret": 0.0,
+          "p95_log_regret": 0.510825624,
+          "max_log_regret": 1.098612289
+        },
+        "frequency": {
+          "optimal": 501,
+          "optimal_fraction": 0.755656109,
+          "total_extra": 255,
+          "mean_extra": 0.384615385,
+          "median_extra": 0.0,
+          "p95_extra": 2.0,
+          "max_extra": 12,
+          "mean_log1p_extra": 0.213712746,
+          "mean_log_regret": 0.081994987,
+          "median_log_regret": 0.0,
+          "p95_log_regret": 0.510825624,
+          "max_log_regret": 1.098612289
+        },
+        "log_tail": {
+          "optimal": 563,
+          "optimal_fraction": 0.849170437,
+          "total_extra": 151,
+          "mean_extra": 0.22775264,
+          "median_extra": 0.0,
+          "p95_extra": 1.0,
+          "max_extra": 12,
+          "mean_log1p_extra": 0.123207981,
+          "mean_log_regret": 0.042069189,
+          "median_log_regret": 0.0,
+          "p95_log_regret": 0.287682072,
+          "max_log_regret": 1.098612289
+        },
+        "learned": {
+          "optimal": 566,
+          "optimal_fraction": 0.853695324,
+          "total_extra": 148,
+          "mean_extra": 0.223227753,
+          "median_extra": 0.0,
+          "p95_extra": 1.0,
+          "max_extra": 12,
+          "mean_log1p_extra": 0.120071568,
+          "mean_log_regret": 0.040047948,
+          "median_log_regret": 0.0,
+          "p95_log_regret": 0.287682072,
+          "max_log_regret": 1.098612289
+        }
+      },
+      "learned_minus": {
+        "frequency": {
+          "wins": 76,
+          "ties": 576,
+          "losses": 11,
+          "optimal_fraction": {
+            "difference": 0.098039216,
+            "interval": [
+              0.063348416,
+              0.129713424
+            ]
+          },
+          "extra": {
+            "difference": -0.161387632,
+            "interval": [
+              -0.209653092,
+              -0.110105581
+            ]
+          },
+          "log_regret": {
+            "difference": -0.041947039,
+            "interval": [
+              -0.053539869,
+              -0.030623762
+            ]
+          }
+        }
+      }
+    },
+    "2011-01-24": {
+      "queries": 935,
+      "terms": 55,
+      "minimum_rows": 4257,
+      "minimum_ties": 313,
+      "methods": {
+        "uniform": {
+          "optimal": 816,
+          "optimal_fraction": 0.872727273,
+          "total_extra": 283,
+          "mean_extra": 0.302673797,
+          "median_extra": 0.0,
+          "p95_extra": 2.0,
+          "max_extra": 18,
+          "mean_log1p_extra": 0.140082399,
+          "mean_log_regret": 0.053318701,
+          "median_log_regret": 0.0,
+          "p95_log_regret": 0.510825624,
+          "max_log_regret": 1.272965676
+        },
+        "frequency": {
+          "optimal": 845,
+          "optimal_fraction": 0.903743316,
+          "total_extra": 243,
+          "mean_extra": 0.259893048,
+          "median_extra": 0.0,
+          "p95_extra": 1.3,
+          "max_extra": 33,
+          "mean_log1p_extra": 0.103088408,
+          "mean_log_regret": 0.031977692,
+          "median_log_regret": 0.0,
+          "p95_log_regret": 0.287682072,
+          "max_log_regret": 0.887303195
+        },
+        "log_tail": {
+          "optimal": 845,
+          "optimal_fraction": 0.903743316,
+          "total_extra": 243,
+          "mean_extra": 0.259893048,
+          "median_extra": 0.0,
+          "p95_extra": 1.3,
+          "max_extra": 33,
+          "mean_log1p_extra": 0.103088408,
+          "mean_log_regret": 0.031977692,
+          "median_log_regret": 0.0,
+          "p95_log_regret": 0.287682072,
+          "max_log_regret": 0.887303195
+        },
+        "learned": {
+          "optimal": 874,
+          "optimal_fraction": 0.934759358,
+          "total_extra": 210,
+          "mean_extra": 0.22459893,
+          "median_extra": 0.0,
+          "p95_extra": 1.0,
+          "max_extra": 33,
+          "mean_log1p_extra": 0.075841646,
+          "mean_log_regret": 0.018794142,
+          "median_log_regret": 0.0,
+          "p95_log_regret": 0.187826298,
+          "max_log_regret": 0.887303195
+        }
+      },
+      "learned_minus": {
+        "frequency": {
+          "wins": 35,
+          "ties": 894,
+          "losses": 6,
+          "optimal_fraction": {
+            "difference": 0.031016043,
+            "interval": [
+              0.019251337,
+              0.04171123
+            ]
+          },
+          "extra": {
+            "difference": -0.035294118,
+            "interval": [
+              -0.067379679,
+              0.002139037
+            ]
+          },
+          "log_regret": {
+            "difference": -0.013183551,
+            "interval": [
+              -0.01746653,
+              -0.008885445
+            ]
+          }
+        }
+      }
+    }
+  },
+  "tree_order": [
+    "(((A join B) join C) join D)",
+    "(A join (B join (C join D)))",
+    "((A join B) join (C join D))",
+    "((A join (B join C)) join D)",
+    "(A join ((B join C) join D))"
+  ],
+  "choices": {
+    "uniform": [
+      6,
+      382,
+      1690,
+      0,
+      0
+    ],
+    "frequency": [
+      17,
+      418,
+      1643,
+      0,
+      0
+    ],
+    "log_tail": [
+      17,
+      577,
+      1484,
+      0,
+      0
+    ],
+    "learned": [
+      17,
+      634,
+      1427,
+      0,
+      0
+    ]
+  },
+  "worst": {
+    "uniform": {
+      "extra": {
+        "week": "2011-01-10",
+        "country": "Netherlands",
+        "term": "NUMBER",
+        "answer_rows": 0,
+        "chosen": "(((A join B) join C) join D)",
+        "cheapest": [
+          "((A join B) join (C join D))"
+        ],
+        "tree_rows": [
+          80,
+          56,
+          29,
+          4760,
+          4709
+        ],
+        "extra": 51,
+        "log_regret": 0.993251773
+      },
+      "log_regret": {
+        "week": "2011-01-24",
+        "country": "Finland",
+        "term": "SPICE",
+        "answer_rows": 0,
+        "chosen": "((A join B) join (C join D))",
+        "cheapest": [
+          "(((A join B) join C) join D)"
+        ],
+        "tree_rows": [
+          6,
+          46,
+          24,
+          5599,
+          5617
+        ],
+        "extra": 18,
+        "log_regret": 1.272965676
+      }
+    },
+    "frequency": {
+      "extra": {
+        "week": "2011-01-10",
+        "country": "Netherlands",
+        "term": "NUMBER",
+        "answer_rows": 0,
+        "chosen": "(((A join B) join C) join D)",
+        "cheapest": [
+          "((A join B) join (C join D))"
+        ],
+        "tree_rows": [
+          80,
+          56,
+          29,
+          4760,
+          4709
+        ],
+        "extra": 51,
+        "log_regret": 0.993251773
+      },
+      "log_regret": {
+        "week": "2011-01-17",
+        "country": "Finland",
+        "term": "SPICE",
+        "answer_rows": 0,
+        "chosen": "((A join B) join (C join D))",
+        "cheapest": [
+          "(((A join B) join C) join D)"
+        ],
+        "tree_rows": [
+          5,
+          32,
+          17,
+          4664,
+          4676
+        ],
+        "extra": 12,
+        "log_regret": 1.098612289
+      }
+    },
+    "log_tail": {
+      "extra": {
+        "week": "2011-01-10",
+        "country": "Netherlands",
+        "term": "NUMBER",
+        "answer_rows": 0,
+        "chosen": "(((A join B) join C) join D)",
+        "cheapest": [
+          "((A join B) join (C join D))"
+        ],
+        "tree_rows": [
+          80,
+          56,
+          29,
+          4760,
+          4709
+        ],
+        "extra": 51,
+        "log_regret": 0.993251773
+      },
+      "log_regret": {
+        "week": "2011-01-17",
+        "country": "Finland",
+        "term": "SPICE",
+        "answer_rows": 0,
+        "chosen": "((A join B) join (C join D))",
+        "cheapest": [
+          "(((A join B) join C) join D)"
+        ],
+        "tree_rows": [
+          5,
+          32,
+          17,
+          4664,
+          4676
+        ],
+        "extra": 12,
+        "log_regret": 1.098612289
+      }
+    },
+    "learned": {
+      "extra": {
+        "week": "2011-01-10",
+        "country": "Netherlands",
+        "term": "NUMBER",
+        "answer_rows": 0,
+        "chosen": "(((A join B) join C) join D)",
+        "cheapest": [
+          "((A join B) join (C join D))"
+        ],
+        "tree_rows": [
+          80,
+          56,
+          29,
+          4760,
+          4709
+        ],
+        "extra": 51,
+        "log_regret": 0.993251773
+      },
+      "log_regret": {
+        "week": "2011-01-17",
+        "country": "Finland",
+        "term": "SPICE",
+        "answer_rows": 0,
+        "chosen": "((A join B) join (C join D))",
+        "cheapest": [
+          "(((A join B) join C) join D)"
+        ],
+        "tree_rows": [
+          5,
+          32,
+          17,
+          4664,
+          4676
+        ],
+        "extra": 12,
+        "log_regret": 1.098612289
+      }
+    }
+  }
+}

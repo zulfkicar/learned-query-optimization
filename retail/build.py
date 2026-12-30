@@ -39,14 +39,14 @@ def source_rows(path):
                 yield values
 
 
-def tables(rows):
+def tables(rows, *, start=START):
     header = "InvoiceNo StockCode Description Quantity InvoiceDate UnitPrice CustomerID Country"
     if next(rows) != header.split():
         raise ValueError("Unexpected input columns.")
     customers, invoices, products, lines = {}, {}, {}, []
     for inv, sku, name, qty, when, price, customer, country in rows:
         day = int(float(when))
-        if not START <= day < START + 7:
+        if not start <= day < start + 7:
             continue
         if (not inv.isdigit() or not customer or not name.strip() or not country
                 or int(qty) <= 0 or float(price) <= 0 or not re.fullmatch(r"[0-9]{5}[A-Za-z]*", sku)):

@@ -1,0 +1,21 @@
+{
+  "protocol_sha256": "154a744e4c6681ee1e4adeb8fd52ab025da61926e9d1aa1fe7b92d10779e4c93",
+  "words": 1240,
+  "distinct_filters": 1158,
+  "countries": 20,
+  "zero_invoice_pairs": 0,
+  "watch_hits": 187,
+  "shared_pairs": 0,
+  "watch": {
+    "pairs": 123,
+    "terms": 88,
+    "december_words": 0,
+    "sha256": "7b11d962da2e5d3e6a47f6e18e0bb354b0a85e2dbee992d3ee3f2cce7f82e531"
+  },
+  "volume": {
+    "pairs": 200,
+    "terms": 94,
+    "december_words": 92,
+    "sha256": "67927eef71493cc6a1403e933726e6a8d6c72af38ae9eaa9a612625dc35db298"
+  }
+}

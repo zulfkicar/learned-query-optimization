@@ -6,9 +6,9 @@ For example, a retailer wants every invoice line containing `MUG` in the product
 
 I compared a simple estimate based on how often keys occur with two ways of using a model trained on earlier queries. I kept the algorithm that chooses the join order the same throughout. This let me measure what changed just because the row estimates changed.
 
-Across **1,296 synthetic queries**, the frequency estimate led to cheaper plans on average. The most interesting case involved five tables, two possible next steps and exactly the same final answer.
+Across **1,296 synthetic queries**, the frequency estimate led to cheaper plans on average. Learning helped on **2,078 generated searches over real purchases**, but almost all of the saving came from queries that returned nothing. On a later test of popular items, a single search reversed the result.
 
-[Run the SQLite example](#a-purchase-query-in-sqlite) · [Try a query](#try-a-query) · [Read the methods](METHODS.md) · [See the 1,296 comparisons](cases.csv)
+[Run the SQLite example](#a-purchase-query-in-sqlite) · [Retail results](retail/results.md) · [Repeated searches](#repeating-the-searches-in-later-weeks) · [Try a query](#try-a-query) · [Synthetic methods](METHODS.md) · [See the 1,296 comparisons](cases.csv)
 
 ## A purchase query in SQLite
 
@@ -23,9 +23,79 @@ For France, eight invoices lead to 170 lines. Just eight of those lines match th
 
 The totals count rows produced by three joins, including the final answer. They don't measure elapsed time. The [walkthrough](retail/README.md) includes all five orders, SQLite’s own plan and a search for `CANDLE` where the planner makes the wrong choice.
 
-This example uses the same planner with a simple estimate based on table sizes. The learned estimators below were tested separately on synthetic queries.
+## Learning from earlier purchases
+
+How many lines will the matching products account for? I trained a small
+gradient-boosted model to correct that one estimate. It saw 1,134 distinct
+description filters from 6–12 December 2010. I then generated searches for
+88 new terms on three weekly databases from 10–30 January 2011. I paired
+each term with every country in its week. The purchases are real. The
+searches are not a log of what customers typed.
+
+All four estimators used the [same planner](plan.py) and the same five
+orders. The frequency estimate keeps the 32 most frequent keys in each of
+two columns and assigns the rest their average frequency. Log tail changes
+the product average to a mean on the log scale. The model instead learns a
+correction from the December joins.
+
+| Estimate | Optimal searches | Extra rows in total | Mean log regret |
+|---|---:|---:|---:|
+| Uniform | 1,712 (82.39%) | 838 | 0.06665 |
+| Frequency | 1,746 (84.02%) | 744 | 0.05606 |
+| Log tail | 1,869 (89.94%) | 545 | 0.03046 |
+| Learned | 1,901 (91.48%) | 509 | 0.02388 |
+
+Learning saved 235 rows relative to frequency. **226 of those came from
+empty searches**, which made up 1,891 of the 2,078 cases. On the 187
+nonempty searches, learning added 29 rows above the minimum, frequency
+38 and uniform just 24. All four missed the same worst case: for
+`NUMBER` in the Netherlands in the first week, they produced 80 rows
+instead of 29 and returned no lines.
+
+The difference in mean log regret was −0.03218 against frequency and
+−0.00658 against log tail. Resampling whole terms gave 95% intervals of
+[−0.03895, −0.02507] and [−0.00900, −0.00409]. Against log tail the
+difference in *absolute* rows was only 36 across all searches, and the
+interval for the mean row difference included zero. These are logical row
+counts, not timings.
+
+[Results by week, answer and country size](retail/results.md) ·
+[Split and features](retail/PROTOCOL.md) ·
+[Reproduce the retail study](retail/README.md#reproduce-the-learned-comparison)
+
+## Repeating the searches in later weeks
+
+An analyst might rerun last month’s searches. I kept the December model
+and made two lists using only January purchases. The first contains
+country and term pairs that had returned at least one invoice line in
+the earlier test. The second takes ten terms per country by the number of
+distinct invoices they matched.
+
+I ran each list once a week from 7 February to 6 March 2011. When a country
+or product filter was empty, the database could return an empty answer
+without choosing a join order. Those cases are in **Scheduled** but not
+**Planned**.
+
+| List | Scheduled | Planned | Cheaper with learning | Same cost | Costlier with learning | Net rows saved |
+|---|---:|---:|---:|---:|---:|---:|
+| Previously successful searches | 492 | 247 | 6 | 237 | 4 | −15 |
+| Popular terms | 800 | 430 | 5 | 420 | 5 | +126 |
+
+![Ten popular searches changed cost. Finland and HEARTS saved 141 rows, more than the net saving of 126. The other 420 plan costs tied.](retail/impact.svg)
+
+In the last week, `HEARTS` in Finland returned no invoice lines. The
+frequency estimate led to a plan that produced 195 rows along the way.
+The learned estimate led to one that produced 54. Without that single
+search, the model would have cost 15 extra rows on the popular list.
+Neither list shows a consistent advantage across terms.
+
+[All 20 cost differences](retail/impact.csv) · [How I formed and tested the lists](retail/REPEATS.md) · [Reproduce the figure](retail/README.md#replaying-the-watch-list)
 
 ## How one estimate changes the plan
+
+The synthetic study asks a different question: can a model trained on one
+set of table relationships pick good plans on a new shape? It uses separate
+models and data.
 
 Here, the allowed joins are A–E, B–E, C–D and D–E. Both plans first form AE (180 rows) and CD (32 rows). The next step depends on which intermediate result the optimizer expects to be smaller.
 

@@ -1,0 +1,1063 @@
+{
+  "choices_sha256": "ea185be0d44f3b31abe1d352febe71ab293a58e66f948808f5c5656b0d37619a",
+  "watch": {
+    "scheduled": 492,
+    "short_circuits": 245,
+    "missing": {
+      "country": 30,
+      "listing": 200,
+      "both": 15
+    },
+    "materialized_queries": 8,
+    "weeks": {
+      "2011-02-07": {
+        "scheduled": 123,
+        "short_circuits": 74,
+        "missing": {
+          "country": 10,
+          "listing": 55,
+          "both": 9
+        },
+        "planned": 49,
+        "terms": 35,
+        "nonempty": 32,
+        "empty": 17,
+        "minimum_rows": 440,
+        "rows_saved": -2,
+        "methods": {
+          "uniform": {
+            "optimal": 42,
+            "total_extra": 28,
+            "max_extra": 12,
+            "mean_log_regret": 0.047581093
+          },
+          "frequency": {
+            "optimal": 43,
+            "total_extra": 25,
+            "max_extra": 12,
+            "mean_log_regret": 0.044855963
+          },
+          "log_tail": {
+            "optimal": 43,
+            "total_extra": 27,
+            "max_extra": 12,
+            "mean_log_regret": 0.034714683
+          },
+          "learned": {
+            "optimal": 43,
+            "total_extra": 27,
+            "max_extra": 12,
+            "mean_log_regret": 0.034714683
+          }
+        },
+        "learned_win_tie_loss": {
+          "uniform": [
+            3,
+            44,
+            2
+          ],
+          "frequency": [
+            2,
+            45,
+            2
+          ],
+          "log_tail": [
+            0,
+            49,
+            0
+          ]
+        },
+        "learned_minus_frequency": {
+          "extra": {
+            "difference": 0.040816327,
+            "interval": [
+              -0.157894737,
+              0.232172619
+            ]
+          },
+          "log_regret": {
+            "difference": -0.01014128,
+            "interval": [
+              -0.046438693,
+              0.017110713
+            ]
+          }
+        }
+      },
+      "2011-02-14": {
+        "scheduled": 123,
+        "short_circuits": 57,
+        "missing": {
+          "country": 5,
+          "listing": 47,
+          "both": 5
+        },
+        "planned": 66,
+        "terms": 44,
+        "nonempty": 41,
+        "empty": 25,
+        "minimum_rows": 689,
+        "rows_saved": 5,
+        "methods": {
+          "uniform": {
+            "optimal": 56,
+            "total_extra": 29,
+            "max_extra": 8,
+            "mean_log_regret": 0.056879934
+          },
+          "frequency": {
+            "optimal": 57,
+            "total_extra": 73,
+            "max_extra": 47,
+            "mean_log_regret": 0.045000606
+          },
+          "log_tail": {
+            "optimal": 57,
+            "total_extra": 73,
+            "max_extra": 47,
+            "mean_log_regret": 0.045000606
+          },
+          "learned": {
+            "optimal": 59,
+            "total_extra": 68,
+            "max_extra": 47,
+            "mean_log_regret": 0.034071544
+          }
+        },
+        "learned_win_tie_loss": {
+          "uniform": [
+            5,
+            59,
+            2
+          ],
+          "frequency": [
+            2,
+            64,
+            0
+          ],
+          "log_tail": [
+            2,
+            64,
+            0
+          ]
+        },
+        "learned_minus_frequency": {
+          "extra": {
+            "difference": -0.075757576,
+            "interval": [
+              -0.191825011,
+              0
+            ]
+          },
+          "log_regret": {
+            "difference": -0.010929061,
+            "interval": [
+              -0.028546862,
+              0
+            ]
+          }
+        }
+      },
+      "2011-02-21": {
+        "scheduled": 123,
+        "short_circuits": 59,
+        "missing": {
+          "country": 11,
+          "listing": 47,
+          "both": 1
+        },
+        "planned": 64,
+        "terms": 44,
+        "nonempty": 41,
+        "empty": 23,
+        "minimum_rows": 614,
+        "rows_saved": 0,
+        "methods": {
+          "uniform": {
+            "optimal": 54,
+            "total_extra": 42,
+            "max_extra": 14,
+            "mean_log_regret": 0.060717509
+          },
+          "frequency": {
+            "optimal": 57,
+            "total_extra": 13,
+            "max_extra": 5,
+            "mean_log_regret": 0.023581133
+          },
+          "log_tail": {
+            "optimal": 57,
+            "total_extra": 13,
+            "max_extra": 5,
+            "mean_log_regret": 0.023581133
+          },
+          "learned": {
+            "optimal": 57,
+            "total_extra": 13,
+            "max_extra": 5,
+            "mean_log_regret": 0.023581133
+          }
+        },
+        "learned_win_tie_loss": {
+          "uniform": [
+            4,
+            59,
+            1
+          ],
+          "frequency": [
+            0,
+            64,
+            0
+          ],
+          "log_tail": [
+            0,
+            64,
+            0
+          ]
+        },
+        "learned_minus_frequency": {
+          "extra": {
+            "difference": 0,
+            "interval": [
+              0,
+              0
+            ]
+          },
+          "log_regret": {
+            "difference": 0,
+            "interval": [
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "2011-02-28": {
+        "scheduled": 123,
+        "short_circuits": 55,
+        "missing": {
+          "country": 4,
+          "listing": 51,
+          "both": 0
+        },
+        "planned": 68,
+        "terms": 45,
+        "nonempty": 42,
+        "empty": 26,
+        "minimum_rows": 686,
+        "rows_saved": -18,
+        "methods": {
+          "uniform": {
+            "optimal": 64,
+            "total_extra": 4,
+            "max_extra": 1,
+            "mean_log_regret": 0.012274217
+          },
+          "frequency": {
+            "optimal": 63,
+            "total_extra": 58,
+            "max_extra": 54,
+            "mean_log_regret": 0.027415679
+          },
+          "log_tail": {
+            "optimal": 63,
+            "total_extra": 58,
+            "max_extra": 54,
+            "mean_log_regret": 0.027415679
+          },
+          "learned": {
+            "optimal": 63,
+            "total_extra": 76,
+            "max_extra": 54,
+            "mean_log_regret": 0.035354108
+          }
+        },
+        "learned_win_tie_loss": {
+          "uniform": [
+            2,
+            63,
+            3
+          ],
+          "frequency": [
+            2,
+            64,
+            2
+          ],
+          "log_tail": [
+            2,
+            64,
+            2
+          ]
+        },
+        "learned_minus_frequency": {
+          "extra": {
+            "difference": 0.264705882,
+            "interval": [
+              -0.066666667,
+              0.869565217
+            ]
+          },
+          "log_regret": {
+            "difference": 0.007938429,
+            "interval": [
+              -0.01215477,
+              0.037169436
+            ]
+          }
+        }
+      }
+    },
+    "planned": 247,
+    "terms": 66,
+    "nonempty": 156,
+    "empty": 91,
+    "minimum_rows": 2429,
+    "rows_saved": -15,
+    "methods": {
+      "uniform": {
+        "optimal": 216,
+        "total_extra": 103,
+        "max_extra": 14,
+        "mean_log_regret": 0.04374946
+      },
+      "frequency": {
+        "optimal": 220,
+        "total_extra": 169,
+        "max_extra": 54,
+        "mean_log_regret": 0.034580732
+      },
+      "log_tail": {
+        "optimal": 220,
+        "total_extra": 171,
+        "max_extra": 54,
+        "mean_log_regret": 0.032568899
+      },
+      "learned": {
+        "optimal": 222,
+        "total_extra": 184,
+        "max_extra": 54,
+        "mean_log_regret": 0.031834062
+      }
+    },
+    "learned_win_tie_loss": {
+      "uniform": [
+        14,
+        225,
+        8
+      ],
+      "frequency": [
+        6,
+        237,
+        4
+      ],
+      "log_tail": [
+        4,
+        241,
+        2
+      ]
+    },
+    "learned_minus_frequency": {
+      "extra": {
+        "difference": 0.060728745,
+        "interval": [
+          -0.070834888,
+          0.258067449
+        ]
+      },
+      "log_regret": {
+        "difference": -0.002746671,
+        "interval": [
+          -0.014829889,
+          0.009742609
+        ]
+      }
+    },
+    "empty_answers": {
+      "planned": 91,
+      "terms": 27,
+      "nonempty": 0,
+      "empty": 91,
+      "minimum_rows": 696,
+      "rows_saved": -5,
+      "methods": {
+        "uniform": {
+          "optimal": 61,
+          "total_extra": 100,
+          "max_extra": 14,
+          "mean_log_regret": 0.114292873
+        },
+        "frequency": {
+          "optimal": 67,
+          "total_extra": 113,
+          "max_extra": 54,
+          "mean_log_regret": 0.077876584
+        },
+        "log_tail": {
+          "optimal": 67,
+          "total_extra": 115,
+          "max_extra": 54,
+          "mean_log_regret": 0.072415895
+        },
+        "learned": {
+          "optimal": 70,
+          "total_extra": 118,
+          "max_extra": 54,
+          "mean_log_regret": 0.065566031
+        }
+      },
+      "learned_win_tie_loss": {
+        "uniform": [
+          13,
+          74,
+          4
+        ],
+        "frequency": [
+          6,
+          82,
+          3
+        ],
+        "log_tail": [
+          4,
+          86,
+          1
+        ]
+      },
+      "learned_minus_frequency": {
+        "extra": {
+          "difference": 0.054945055,
+          "interval": [
+            -0.189901863,
+            0.384046346
+          ]
+        },
+        "log_regret": {
+          "difference": -0.012310553,
+          "interval": [
+            -0.039231057,
+            0.013856333
+          ]
+        }
+      }
+    },
+    "nonempty_answers": {
+      "planned": 156,
+      "terms": 62,
+      "nonempty": 156,
+      "empty": 0,
+      "minimum_rows": 1733,
+      "rows_saved": -10,
+      "methods": {
+        "uniform": {
+          "optimal": 155,
+          "total_extra": 3,
+          "max_extra": 3,
+          "mean_log_regret": 0.002599135
+        },
+        "frequency": {
+          "optimal": 153,
+          "total_extra": 56,
+          "max_extra": 47,
+          "mean_log_regret": 0.009324818
+        },
+        "log_tail": {
+          "optimal": 153,
+          "total_extra": 56,
+          "max_extra": 47,
+          "mean_log_regret": 0.009324818
+        },
+        "learned": {
+          "optimal": 152,
+          "total_extra": 66,
+          "max_extra": 47,
+          "mean_log_regret": 0.01215708
+        }
+      },
+      "learned_win_tie_loss": {
+        "uniform": [
+          1,
+          151,
+          4
+        ],
+        "frequency": [
+          0,
+          155,
+          1
+        ],
+        "log_tail": [
+          0,
+          155,
+          1
+        ]
+      },
+      "learned_minus_frequency": {
+        "extra": {
+          "difference": 0.064102564,
+          "interval": [
+            0,
+            0.194805195
+          ]
+        },
+        "log_regret": {
+          "difference": 0.002832261,
+          "interval": [
+            0,
+            0.008607132
+          ]
+        }
+      }
+    },
+    "example": {
+      "week": "2011-02-28",
+      "country": "EIRE",
+      "term": "SONG",
+      "listings": 1,
+      "AB": 3,
+      "ABC": 80,
+      "CD": 13,
+      "answer": 1,
+      "tree_rows": [
+        84,
+        27,
+        17,
+        5647,
+        5580
+      ],
+      "tree_indices": {
+        "uniform": 2,
+        "frequency": 2,
+        "log_tail": 2,
+        "learned": 1
+      }
+    }
+  },
+  "volume": {
+    "scheduled": 800,
+    "short_circuits": 370,
+    "missing": {
+      "country": 367,
+      "listing": 0,
+      "both": 3
+    },
+    "materialized_queries": 8,
+    "weeks": {
+      "2011-02-07": {
+        "scheduled": 200,
+        "short_circuits": 110,
+        "missing": {
+          "country": 109,
+          "listing": 0,
+          "both": 1
+        },
+        "planned": 90,
+        "terms": 45,
+        "nonempty": 60,
+        "empty": 30,
+        "minimum_rows": 10273,
+        "rows_saved": -64,
+        "methods": {
+          "uniform": {
+            "optimal": 80,
+            "total_extra": 179,
+            "max_extra": 58,
+            "mean_log_regret": 0.031155262
+          },
+          "frequency": {
+            "optimal": 79,
+            "total_extra": 170,
+            "max_extra": 44,
+            "mean_log_regret": 0.033798186
+          },
+          "log_tail": {
+            "optimal": 77,
+            "total_extra": 261,
+            "max_extra": 58,
+            "mean_log_regret": 0.045820843
+          },
+          "learned": {
+            "optimal": 77,
+            "total_extra": 234,
+            "max_extra": 58,
+            "mean_log_regret": 0.045337168
+          }
+        },
+        "learned_win_tie_loss": {
+          "uniform": [
+            1,
+            85,
+            4
+          ],
+          "frequency": [
+            0,
+            88,
+            2
+          ],
+          "log_tail": [
+            1,
+            88,
+            1
+          ]
+        },
+        "learned_minus_frequency": {
+          "extra": {
+            "difference": 0.711111111,
+            "interval": [
+              0,
+              2.432432432
+            ]
+          },
+          "log_regret": {
+            "difference": 0.011538982,
+            "interval": [
+              0,
+              0.033494833
+            ]
+          }
+        }
+      },
+      "2011-02-14": {
+        "scheduled": 200,
+        "short_circuits": 100,
+        "missing": {
+          "country": 100,
+          "listing": 0,
+          "both": 0
+        },
+        "planned": 100,
+        "terms": 49,
+        "nonempty": 63,
+        "empty": 37,
+        "minimum_rows": 15181,
+        "rows_saved": 42,
+        "methods": {
+          "uniform": {
+            "optimal": 89,
+            "total_extra": 676,
+            "max_extra": 185,
+            "mean_log_regret": 0.042784665
+          },
+          "frequency": {
+            "optimal": 92,
+            "total_extra": 236,
+            "max_extra": 112,
+            "mean_log_regret": 0.019926984
+          },
+          "log_tail": {
+            "optimal": 91,
+            "total_extra": 279,
+            "max_extra": 112,
+            "mean_log_regret": 0.020473151
+          },
+          "learned": {
+            "optimal": 93,
+            "total_extra": 194,
+            "max_extra": 112,
+            "mean_log_regret": 0.017235697
+          }
+        },
+        "learned_win_tie_loss": {
+          "uniform": [
+            5,
+            94,
+            1
+          ],
+          "frequency": [
+            1,
+            99,
+            0
+          ],
+          "log_tail": [
+            2,
+            98,
+            0
+          ]
+        },
+        "learned_minus_frequency": {
+          "extra": {
+            "difference": -0.42,
+            "interval": [
+              -1.555555556,
+              0
+            ]
+          },
+          "log_regret": {
+            "difference": -0.002691287,
+            "interval": [
+              -0.009967728,
+              0
+            ]
+          }
+        }
+      },
+      "2011-02-21": {
+        "scheduled": 200,
+        "short_circuits": 90,
+        "missing": {
+          "country": 89,
+          "listing": 0,
+          "both": 1
+        },
+        "planned": 110,
+        "terms": 56,
+        "nonempty": 75,
+        "empty": 35,
+        "minimum_rows": 15229,
+        "rows_saved": -18,
+        "methods": {
+          "uniform": {
+            "optimal": 100,
+            "total_extra": 626,
+            "max_extra": 126,
+            "mean_log_regret": 0.051333283
+          },
+          "frequency": {
+            "optimal": 105,
+            "total_extra": 256,
+            "max_extra": 86,
+            "mean_log_regret": 0.020227642
+          },
+          "log_tail": {
+            "optimal": 104,
+            "total_extra": 386,
+            "max_extra": 112,
+            "mean_log_regret": 0.024915634
+          },
+          "learned": {
+            "optimal": 105,
+            "total_extra": 274,
+            "max_extra": 86,
+            "mean_log_regret": 0.023864794
+          }
+        },
+        "learned_win_tie_loss": {
+          "uniform": [
+            6,
+            103,
+            1
+          ],
+          "frequency": [
+            1,
+            108,
+            1
+          ],
+          "log_tail": [
+            1,
+            109,
+            0
+          ]
+        },
+        "learned_minus_frequency": {
+          "extra": {
+            "difference": 0.163636364,
+            "interval": [
+              -0.315789474,
+              0.825790552
+            ]
+          },
+          "log_regret": {
+            "difference": 0.003637152,
+            "interval": [
+              -0.008161972,
+              0.019547934
+            ]
+          }
+        }
+      },
+      "2011-02-28": {
+        "scheduled": 200,
+        "short_circuits": 70,
+        "missing": {
+          "country": 69,
+          "listing": 0,
+          "both": 1
+        },
+        "planned": 130,
+        "terms": 65,
+        "nonempty": 80,
+        "empty": 50,
+        "minimum_rows": 17171,
+        "rows_saved": 166,
+        "methods": {
+          "uniform": {
+            "optimal": 117,
+            "total_extra": 626,
+            "max_extra": 143,
+            "mean_log_regret": 0.051627693
+          },
+          "frequency": {
+            "optimal": 118,
+            "total_extra": 557,
+            "max_extra": 143,
+            "mean_log_regret": 0.048314352
+          },
+          "log_tail": {
+            "optimal": 117,
+            "total_extra": 434,
+            "max_extra": 143,
+            "mean_log_regret": 0.038775087
+          },
+          "learned": {
+            "optimal": 119,
+            "total_extra": 391,
+            "max_extra": 143,
+            "mean_log_regret": 0.030287336
+          }
+        },
+        "learned_win_tie_loss": {
+          "uniform": [
+            6,
+            120,
+            4
+          ],
+          "frequency": [
+            3,
+            125,
+            2
+          ],
+          "log_tail": [
+            3,
+            126,
+            1
+          ]
+        },
+        "learned_minus_frequency": {
+          "extra": {
+            "difference": -1.276923077,
+            "interval": [
+              -3.924192547,
+              0.094488189
+            ]
+          },
+          "log_regret": {
+            "difference": -0.018027016,
+            "interval": [
+              -0.048731857,
+              0.00489898
+            ]
+          }
+        }
+      }
+    },
+    "planned": 430,
+    "terms": 75,
+    "nonempty": 278,
+    "empty": 152,
+    "minimum_rows": 57854,
+    "rows_saved": 126,
+    "methods": {
+      "uniform": {
+        "optimal": 386,
+        "total_extra": 2107,
+        "max_extra": 185,
+        "mean_log_regret": 0.045210933
+      },
+      "frequency": {
+        "optimal": 394,
+        "total_extra": 1219,
+        "max_extra": 143,
+        "mean_log_regret": 0.031489399
+      },
+      "log_tail": {
+        "optimal": 389,
+        "total_extra": 1360,
+        "max_extra": 143,
+        "mean_log_regret": 0.032448074
+      },
+      "learned": {
+        "optimal": 394,
+        "total_extra": 1093,
+        "max_extra": 143,
+        "mean_log_regret": 0.02875906
+      }
+    },
+    "learned_win_tie_loss": {
+      "uniform": [
+        18,
+        402,
+        10
+      ],
+      "frequency": [
+        5,
+        420,
+        5
+      ],
+      "log_tail": [
+        7,
+        421,
+        2
+      ]
+    },
+    "learned_minus_frequency": {
+      "extra": {
+        "difference": -0.293023256,
+        "interval": [
+          -1.12265625,
+          0.193376231
+        ]
+      },
+      "log_regret": {
+        "difference": -0.002730339,
+        "interval": [
+          -0.013586034,
+          0.00582041
+        ]
+      }
+    },
+    "empty_answers": {
+      "planned": 152,
+      "terms": 65,
+      "nonempty": 0,
+      "empty": 152,
+      "minimum_rows": 3606,
+      "rows_saved": 108,
+      "methods": {
+        "uniform": {
+          "optimal": 136,
+          "total_extra": 325,
+          "max_extra": 141,
+          "mean_log_regret": 0.044204634
+        },
+        "frequency": {
+          "optimal": 137,
+          "total_extra": 255,
+          "max_extra": 141,
+          "mean_log_regret": 0.03663999
+        },
+        "log_tail": {
+          "optimal": 136,
+          "total_extra": 161,
+          "max_extra": 58,
+          "mean_log_regret": 0.030296491
+        },
+        "learned": {
+          "optimal": 137,
+          "total_extra": 147,
+          "max_extra": 58,
+          "mean_log_regret": 0.025959349
+        }
+      },
+      "learned_win_tie_loss": {
+        "uniform": [
+          4,
+          145,
+          3
+        ],
+        "frequency": [
+          3,
+          146,
+          3
+        ],
+        "log_tail": [
+          1,
+          151,
+          0
+        ]
+      },
+      "learned_minus_frequency": {
+        "extra": {
+          "difference": -0.710526316,
+          "interval": [
+            -2.986481498,
+            0.876051636
+          ]
+        },
+        "log_regret": {
+          "difference": -0.010680641,
+          "interval": [
+            -0.037383578,
+            0.011620006
+          ]
+        }
+      }
+    },
+    "nonempty_answers": {
+      "planned": 278,
+      "terms": 52,
+      "nonempty": 278,
+      "empty": 0,
+      "minimum_rows": 54248,
+      "rows_saved": 18,
+      "methods": {
+        "uniform": {
+          "optimal": 250,
+          "total_extra": 1782,
+          "max_extra": 185,
+          "mean_log_regret": 0.04576114
+        },
+        "frequency": {
+          "optimal": 257,
+          "total_extra": 964,
+          "max_extra": 143,
+          "mean_log_regret": 0.028673248
+        },
+        "log_tail": {
+          "optimal": 253,
+          "total_extra": 1199,
+          "max_extra": 143,
+          "mean_log_regret": 0.03362448
+        },
+        "learned": {
+          "optimal": 257,
+          "total_extra": 946,
+          "max_extra": 143,
+          "mean_log_regret": 0.030289837
+        }
+      },
+      "learned_win_tie_loss": {
+        "uniform": [
+          14,
+          257,
+          7
+        ],
+        "frequency": [
+          2,
+          274,
+          2
+        ],
+        "log_tail": [
+          6,
+          270,
+          2
+        ]
+      },
+      "learned_minus_frequency": {
+        "extra": {
+          "difference": -0.064748201,
+          "interval": [
+            -0.479560088,
+            0.28697439
+          ]
+        },
+        "log_regret": {
+          "difference": 0.001616589,
+          "interval": [
+            -0.003795204,
+            0.008620504
+          ]
+        }
+      }
+    },
+    "example": {
+      "week": "2011-02-28",
+      "country": "Finland",
+      "term": "HEARTS",
+      "listings": 13,
+      "AB": 2,
+      "ABC": 193,
+      "CD": 52,
+      "answer": 0,
+      "tree_rows": [
+        195,
+        104,
+        54,
+        5759,
+        5618
+      ],
+      "tree_indices": {
+        "uniform": 0,
+        "frequency": 0,
+        "log_tail": 2,
+        "learned": 2
+      }
+    }
+  }
+}
